@@ -1,0 +1,7 @@
+# Ignore Data
+data/
+__pycache__/
+*.csv
+
+# Ignore System Files
+.DS_Store
