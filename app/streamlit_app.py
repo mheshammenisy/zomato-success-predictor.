@@ -12,10 +12,9 @@ st.write("Enter the restaurant details below to check if it will be successful!"
 
 # --- LOAD SAVED FILES ---
 
-base_path = r'C:\project_structure\project_structure'
-model_path = os.path.join(base_path, 'models', 'zomato_model.pkl')
-scaler_path = os.path.join(base_path, 'models', 'zomato_scaler.pkl')
-options_path = os.path.join(base_path, 'zomato_options.json')
+model_path = os.path.join("models", "zomato_model.pkl")
+scaler_path = os.path.join("models", "zomato_scaler.pkl")
+options_path = os.path.join("zomato_options.json")
 
 
 @st.cache_resource
