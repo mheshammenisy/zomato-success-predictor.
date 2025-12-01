@@ -5,12 +5,13 @@ import numpy as np
 import joblib
 import json
 import os
-
+from pathlib import Path
 st.set_page_config(page_title="Zomato Success Predictor", layout="centered")
 st.title("Zomato Restaurant Success Predictor")
 st.write("Enter the restaurant details below to check if it will be successful!")
 
 # --- LOAD SAVED FILES ---
+ROOT_DIR = Path(__file__).resolve().parent.parent
 
 model_path = os.path.join("models", "zomato_model.pkl")
 scaler_path = os.path.join("models", "zomato_scaler.pkl")
